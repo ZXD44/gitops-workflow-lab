@@ -149,3 +149,4 @@ Unlock Pair Extraordinaire badge
 - Co-author buffer check #4 (1795652059456)
 - Co-author buffer check #5 (1795652070257)
 - Pair sync MINIMON-NE #1 (1796054508133)
+- Pair sync MINIMON-NE #2 (1796054538035)
