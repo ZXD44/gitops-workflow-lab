@@ -176,3 +176,4 @@ Unlock Pair Extraordinaire badge
 - Pair sync MINIMON-NE #26 (1796054811384)
 - Pair sync MINIMON-NE #27 (1796054821886)
 - Pair sync MINIMON-NE #28 (1796054832707)
+- Pair sync MINIMON-NE #29 (1796054843394)
