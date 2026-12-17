@@ -231,3 +231,4 @@ Unlock Pair Extraordinaire badge
 - Co-author sync check #5 (1797513378208)
 - Co-author sync check #6 (1797513391468)
 - Co-author sync check #7 (1797513405194)
+- Co-author sync check #8 (1797513419046)
