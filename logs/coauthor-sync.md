@@ -224,3 +224,4 @@ Unlock Pair Extraordinaire badge
 - Pair sync MINIMON-NE #74 (1796939015674)
 - Pair sync MINIMON-NE #75 (1796939067273)
 - Co-author sync check #1 (1797512856514)
+- Co-author sync check #1 (1797513324450)
